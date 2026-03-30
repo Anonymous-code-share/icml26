@@ -1,0 +1,1509 @@
+args: Namespace(alphamax=0.5, alphamin=-0.5, batch_size=32, checkpoint='checkpoints/DGCNN-random9-6896', epoch=300, f=10, isCat=True, learning_rate=0.1, min_lr=0.001, model='DGCNN', msg='random9', num_classes=40, num_points=1024, rand_center_num=0, sample='random', seed=6896, shuffle=False, smoothing=False, weight_decay=0.0001, workers=8)
+==> Building model..
+==> Preparing data..
+Epoch(1/300) Learning Rate 0.1:
+Training loss:6.202 acc_avg:21.541% acc:39.363% time:419s
+Testing loss:2.401 acc_avg:36.526% acc:50.77% time:4s [best test acc: 50.77%] 
+
+
+Epoch(2/300) Learning Rate 0.09999728588359286:
+Training loss:5.27 acc_avg:37.064% acc:57.029% time:384s
+Testing loss:2.163 acc_avg:46.868% acc:61.75% time:4s [best test acc: 61.75%] 
+
+
+Epoch(3/300) Learning Rate 0.09998914383200486:
+Training loss:4.942 acc_avg:45.897% acc:63.874% time:367s
+Testing loss:1.981 acc_avg:61.09% acc:72.326% time:4s [best test acc: 72.326%] 
+
+
+Epoch(4/300) Learning Rate 0.09997557473810371:
+Training loss:4.828 acc_avg:49.757% acc:66.602% time:339s
+Testing loss:1.907 acc_avg:62.219% acc:74.797% time:4s [best test acc: 74.797%] 
+
+
+Epoch(5/300) Learning Rate 0.09995658008989348:
+Training loss:4.703 acc_avg:53.219% acc:69.305% time:333s
+Testing loss:1.916 acc_avg:61.374% acc:73.501% time:4s [best test acc: 74.797%] 
+
+
+Epoch(6/300) Learning Rate 0.0999321619703514:
+Training loss:4.634 acc_avg:56.212% acc:71.203% time:315s
+Testing loss:1.909 acc_avg:62.691% acc:74.676% time:4s [best test acc: 74.797%] 
+
+
+Epoch(7/300) Learning Rate 0.09990232305719944:
+Training loss:4.551 acc_avg:57.544% acc:72.425% time:303s
+Testing loss:1.774 acc_avg:69.181% acc:80.267% time:4s [best test acc: 80.267%] 
+
+
+Epoch(8/300) Learning Rate 0.09986706662261066:
+Training loss:4.506 acc_avg:60.112% acc:73.845% time:288s
+Testing loss:1.825 acc_avg:68.291% acc:77.634% time:4s [best test acc: 80.267%] 
+
+
+Epoch(9/300) Learning Rate 0.09982639653285046:
+Training loss:4.462 acc_avg:61.322% acc:74.481% time:298s
+Testing loss:1.749 acc_avg:71.189% acc:81.564% time:4s [best test acc: 81.564%] 
+
+
+Epoch(10/300) Learning Rate 0.09978031724785244:
+Training loss:4.393 acc_avg:62.949% acc:75.723% time:302s
+Testing loss:1.738 acc_avg:73.688% acc:82.82% time:4s [best test acc: 82.82%] 
+
+
+Epoch(11/300) Learning Rate 0.09972883382072951:
+Training loss:4.35 acc_avg:64.515% acc:76.807% time:299s
+Testing loss:1.741 acc_avg:74.031% acc:83.387% time:4s [best test acc: 83.387%] 
+
+
+Epoch(12/300) Learning Rate 0.09967195189721961:
+Training loss:4.344 acc_avg:64.793% acc:77.092% time:296s
+Testing loss:1.698 acc_avg:75.265% acc:84.522% time:4s [best test acc: 84.522%] 
+
+
+Epoch(13/300) Learning Rate 0.09960967771506665:
+Training loss:4.302 acc_avg:65.392% acc:77.326% time:299s
+Testing loss:1.704 acc_avg:75.355% acc:84.927% time:4s [best test acc: 84.927%] 
+
+
+Epoch(14/300) Learning Rate 0.09954201810333645:
+Training loss:4.27 acc_avg:66.747% acc:78.405% time:303s
+Testing loss:1.703 acc_avg:76.202% acc:83.833% time:4s [best test acc: 84.927%] 
+
+
+Epoch(15/300) Learning Rate 0.09946898048166791:
+Training loss:4.28 acc_avg:67.024% acc:78.43% time:300s
+Testing loss:1.682 acc_avg:75.047% acc:85.575% time:4s [best test acc: 85.575%] 
+
+
+Epoch(16/300) Learning Rate 0.0993905728594593:
+Training loss:4.253 acc_avg:67.624% acc:79.046% time:300s
+Testing loss:1.683 acc_avg:77.709% acc:84.643% time:4s [best test acc: 85.575%] 
+
+
+Epoch(17/300) Learning Rate 0.09930680383498998:
+Training loss:4.226 acc_avg:68.126% acc:79.046% time:299s
+Testing loss:1.713 acc_avg:77.556% acc:84.481% time:4s [best test acc: 85.575%] 
+
+
+Epoch(18/300) Learning Rate 0.09921768259447744:
+Training loss:4.196 acc_avg:69.524% acc:80.151% time:294s
+Testing loss:1.648 acc_avg:80.263% acc:87.48% time:4s [best test acc: 87.48%] 
+
+
+Epoch(19/300) Learning Rate 0.09912321891107008:
+Training loss:4.17 acc_avg:70.223% acc:80.497% time:303s
+Testing loss:1.669 acc_avg:77.171% acc:85.089% time:4s [best test acc: 87.48%] 
+
+
+Epoch(20/300) Learning Rate 0.09902342314377521:
+Training loss:4.177 acc_avg:70.226% acc:80.492% time:301s
+Testing loss:1.7 acc_avg:77.133% acc:85.413% time:4s [best test acc: 87.48%] 
+
+
+Epoch(21/300) Learning Rate 0.09891830623632336:
+Training loss:4.19 acc_avg:69.813% acc:80.176% time:298s
+Testing loss:1.674 acc_avg:74.661% acc:83.914% time:4s [best test acc: 87.48%] 
+
+
+Epoch(22/300) Learning Rate 0.09880787971596798:
+Training loss:4.148 acc_avg:70.94% acc:81.163% time:299s
+Testing loss:1.656 acc_avg:77.665% acc:85.94% time:4s [best test acc: 87.48%] 
+
+
+Epoch(23/300) Learning Rate 0.09869215569222142:
+Training loss:4.139 acc_avg:71.95% acc:81.474% time:295s
+Testing loss:1.63 acc_avg:78.576% acc:87.642% time:4s [best test acc: 87.642%] 
+
+
+Epoch(24/300) Learning Rate 0.09857114685552698:
+Training loss:4.102 acc_avg:72.596% acc:82.136% time:307s
+Testing loss:1.645 acc_avg:80.726% acc:87.237% time:4s [best test acc: 87.642%] 
+
+
+Epoch(25/300) Learning Rate 0.09844486647586724:
+Training loss:4.121 acc_avg:71.753% acc:81.591% time:310s
+Testing loss:1.671 acc_avg:80.854% acc:87.034% time:4s [best test acc: 87.642%] 
+
+
+Epoch(26/300) Learning Rate 0.09831332840130888:
+Training loss:4.11 acc_avg:71.936% acc:81.739% time:290s
+Testing loss:1.649 acc_avg:79.344% acc:86.386% time:4s [best test acc: 87.642%] 
+
+
+Epoch(27/300) Learning Rate 0.09817654705648408:
+Training loss:4.127 acc_avg:71.742% acc:81.744% time:293s
+Testing loss:1.656 acc_avg:80.959% acc:87.196% time:4s [best test acc: 87.642%] 
+
+
+Epoch(28/300) Learning Rate 0.09803453744100869:
+Training loss:4.108 acc_avg:72.112% acc:81.744% time:286s
+Testing loss:1.646 acc_avg:80.118% acc:85.535% time:4s [best test acc: 87.642%] 
+
+
+Epoch(29/300) Learning Rate 0.09788731512783734:
+Training loss:4.065 acc_avg:72.866% acc:82.4% time:292s
+Testing loss:1.66 acc_avg:81.392% acc:87.034% time:4s [best test acc: 87.642%] 
+
+
+Epoch(30/300) Learning Rate 0.09773489626155572:
+Training loss:4.072 acc_avg:73.202% acc:82.533% time:292s
+Testing loss:1.642 acc_avg:79.346% acc:86.143% time:4s [best test acc: 87.642%] 
+
+
+Epoch(31/300) Learning Rate 0.09757729755661013:
+Training loss:4.103 acc_avg:73.19% acc:82.349% time:273s
+Testing loss:1.609 acc_avg:79.862% acc:87.682% time:4s [best test acc: 87.682%] 
+
+
+Epoch(32/300) Learning Rate 0.09741453629547452:
+Training loss:4.042 acc_avg:72.906% acc:82.273% time:301s
+Testing loss:1.621 acc_avg:80.933% acc:87.885% time:4s [best test acc: 87.885%] 
+
+
+Epoch(33/300) Learning Rate 0.09724663032675533:
+Training loss:4.048 acc_avg:73.816% acc:82.731% time:297s
+Testing loss:1.594 acc_avg:80.708% acc:88.331% time:4s [best test acc: 88.331%] 
+
+
+Epoch(34/300) Learning Rate 0.09707359806323418:
+Training loss:4.039 acc_avg:74.287% acc:83.092% time:292s
+Testing loss:1.651 acc_avg:78.077% acc:85.778% time:4s [best test acc: 88.331%] 
+
+
+Epoch(35/300) Learning Rate 0.09689545847984865:
+Training loss:4.069 acc_avg:74.696% acc:83.433% time:287s
+Testing loss:1.62 acc_avg:81.934% acc:87.52% time:4s [best test acc: 88.331%] 
+
+
+Epoch(36/300) Learning Rate 0.0967122311116115:
+Training loss:4.053 acc_avg:74.041% acc:82.924% time:294s
+Testing loss:1.608 acc_avg:83.013% acc:88.371% time:4s [best test acc: 88.371%] 
+
+
+Epoch(37/300) Learning Rate 0.09652393605146846:
+Training loss:4.038 acc_avg:74.709% acc:83.22% time:294s
+Testing loss:1.604 acc_avg:82.804% acc:88.614% time:4s [best test acc: 88.614%] 
+
+
+Epoch(38/300) Learning Rate 0.09633059394809476:
+Training loss:4.047 acc_avg:74.746% acc:83.449% time:290s
+Testing loss:1.605 acc_avg:81.16% acc:87.601% time:4s [best test acc: 88.614%] 
+
+
+Epoch(39/300) Learning Rate 0.09613222600363079:
+Training loss:4.011 acc_avg:75.282% acc:83.83% time:295s
+Testing loss:1.611 acc_avg:81.89% acc:87.277% time:4s [best test acc: 88.614%] 
+
+
+Epoch(40/300) Learning Rate 0.09592885397135707:
+Training loss:4.006 acc_avg:75.445% acc:83.79% time:292s
+Testing loss:1.578 acc_avg:83.059% acc:89.708% time:4s [best test acc: 89.708%] 
+
+
+Epoch(41/300) Learning Rate 0.09572050015330875:
+Training loss:4.017 acc_avg:75.676% acc:84.009% time:290s
+Testing loss:1.623 acc_avg:81.063% acc:86.75% time:4s [best test acc: 89.708%] 
+
+
+Epoch(42/300) Learning Rate 0.09550718739782992:
+Training loss:4.014 acc_avg:75.681% acc:83.891% time:292s
+Testing loss:1.599 acc_avg:83.63% acc:88.857% time:4s [best test acc: 89.708%] 
+
+
+Epoch(43/300) Learning Rate 0.095288939097068:
+Training loss:4.0 acc_avg:75.105% acc:83.739% time:290s
+Testing loss:1.59 acc_avg:83.992% acc:89.506% time:4s [best test acc: 89.708%] 
+
+
+Epoch(44/300) Learning Rate 0.09506577918440862:
+Training loss:3.985 acc_avg:75.88% acc:84.115% time:297s
+Testing loss:1.579 acc_avg:83.158% acc:89.06% time:4s [best test acc: 89.708%] 
+
+
+Epoch(45/300) Learning Rate 0.09483773213185097:
+Training loss:4.008 acc_avg:74.948% acc:83.51% time:299s
+Testing loss:1.564 acc_avg:83.988% acc:89.506% time:4s [best test acc: 89.708%] 
+
+
+Epoch(46/300) Learning Rate 0.09460482294732424:
+Training loss:3.996 acc_avg:75.405% acc:83.718% time:297s
+Testing loss:1.6 acc_avg:81.06% acc:87.723% time:4s [best test acc: 89.708%] 
+
+
+Epoch(47/300) Learning Rate 0.09436707717194516:
+Training loss:3.975 acc_avg:76.272% acc:84.334% time:297s
+Testing loss:1.599 acc_avg:81.276% acc:87.804% time:4s [best test acc: 89.708%] 
+
+
+Epoch(48/300) Learning Rate 0.09412452087721714:
+Training loss:3.99 acc_avg:75.587% acc:83.891% time:292s
+Testing loss:1.574 acc_avg:82.314% acc:88.776% time:4s [best test acc: 89.708%] 
+
+
+Epoch(49/300) Learning Rate 0.09387718066217128:
+Training loss:3.97 acc_avg:76.486% acc:84.334% time:293s
+Testing loss:1.581 acc_avg:83.283% acc:89.546% time:4s [best test acc: 89.708%] 
+
+
+Epoch(50/300) Learning Rate 0.09362508365044941:
+Training loss:3.981 acc_avg:75.805% acc:84.065% time:293s
+Testing loss:1.585 acc_avg:81.134% acc:88.169% time:4s [best test acc: 89.708%] 
+
+
+Epoch(51/300) Learning Rate 0.09336825748732974:
+Training loss:3.967 acc_avg:76.041% acc:84.299% time:291s
+Testing loss:1.57 acc_avg:83.576% acc:89.465% time:4s [best test acc: 89.708%] 
+
+
+Epoch(52/300) Learning Rate 0.09310673033669524:
+Training loss:3.926 acc_avg:77.383% acc:85.113% time:293s
+Testing loss:1.565 acc_avg:83.296% acc:89.749% time:4s [best test acc: 89.749%] 
+
+
+Epoch(53/300) Learning Rate 0.09284053087794511:
+Training loss:3.989 acc_avg:76.587% acc:84.68% time:292s
+Testing loss:1.578 acc_avg:82.537% acc:89.141% time:4s [best test acc: 89.749%] 
+
+
+Epoch(54/300) Learning Rate 0.0925696883028498:
+Training loss:3.961 acc_avg:76.254% acc:84.446% time:293s
+Testing loss:1.562 acc_avg:84.466% acc:89.749% time:4s [best test acc: 89.749%] 
+
+
+Epoch(55/300) Learning Rate 0.09229423231234977:
+Training loss:3.94 acc_avg:77.12% acc:84.838% time:293s
+Testing loss:1.602 acc_avg:83.656% acc:87.682% time:4s [best test acc: 89.749%] 
+
+
+Epoch(56/300) Learning Rate 0.09201419311329852:
+Training loss:3.975 acc_avg:76.283% acc:84.161% time:296s
+Testing loss:1.581 acc_avg:83.359% acc:89.1% time:4s [best test acc: 89.749%] 
+
+
+Epoch(57/300) Learning Rate 0.09172960141514995:
+Training loss:3.932 acc_avg:76.076% acc:84.248% time:295s
+Testing loss:1.558 acc_avg:84.43% acc:89.992% time:4s [best test acc: 89.992%] 
+
+
+Epoch(58/300) Learning Rate 0.09144048842659083:
+Training loss:3.909 acc_avg:77.686% acc:85.418% time:301s
+Testing loss:1.57 acc_avg:84.075% acc:88.493% time:4s [best test acc: 89.992%] 
+
+
+Epoch(59/300) Learning Rate 0.09114688585211837:
+Training loss:3.92 acc_avg:77.602% acc:85.194% time:306s
+Testing loss:1.58 acc_avg:85.109% acc:89.708% time:4s [best test acc: 89.992%] 
+
+
+Epoch(60/300) Learning Rate 0.09084882588856345:
+Training loss:3.941 acc_avg:76.791% acc:84.869% time:292s
+Testing loss:1.603 acc_avg:82.529% acc:86.588% time:4s [best test acc: 89.992%] 
+
+
+Epoch(61/300) Learning Rate 0.09054634122155993:
+Training loss:3.937 acc_avg:77.044% acc:84.925% time:282s
+Testing loss:1.568 acc_avg:84.884% acc:89.87% time:4s [best test acc: 89.992%] 
+
+
+Epoch(62/300) Learning Rate 0.0902394650219602:
+Training loss:3.946 acc_avg:77.123% acc:84.904% time:280s
+Testing loss:1.548 acc_avg:83.459% acc:89.344% time:4s [best test acc: 89.992%] 
+
+
+Epoch(63/300) Learning Rate 0.08992823094219775:
+Training loss:3.936 acc_avg:77.347% acc:85.052% time:291s
+Testing loss:1.583 acc_avg:84.344% acc:89.06% time:4s [best test acc: 89.992%] 
+
+
+Epoch(64/300) Learning Rate 0.0896126731125967:
+Training loss:3.893 acc_avg:77.412% acc:85.24% time:291s
+Testing loss:1.558 acc_avg:83.268% acc:89.587% time:4s [best test acc: 89.992%] 
+
+
+Epoch(65/300) Learning Rate 0.08929282613762911:
+Training loss:3.932 acc_avg:78.342% acc:85.591% time:292s
+Testing loss:1.559 acc_avg:85.022% acc:88.938% time:4s [best test acc: 89.992%] 
+
+
+Epoch(66/300) Learning Rate 0.0889687250921201:
+Training loss:3.939 acc_avg:77.716% acc:85.118% time:296s
+Testing loss:1.568 acc_avg:86.037% acc:90.073% time:4s [best test acc: 90.073%] 
+
+
+Epoch(67/300) Learning Rate 0.08864040551740161:
+Training loss:3.888 acc_avg:78.267% acc:85.652% time:290s
+Testing loss:1.567 acc_avg:85.278% acc:90.073% time:4s [best test acc: 90.073%] 
+
+
+Epoch(68/300) Learning Rate 0.08830790341741485:
+Training loss:3.91 acc_avg:78.033% acc:85.444% time:294s
+Testing loss:1.579 acc_avg:85.287% acc:90.154% time:4s [best test acc: 90.154%] 
+
+
+Epoch(69/300) Learning Rate 0.08797125525476199:
+Training loss:3.935 acc_avg:77.703% acc:85.296% time:289s
+Testing loss:1.618 acc_avg:82.965% acc:88.736% time:4s [best test acc: 90.154%] 
+
+
+Epoch(70/300) Learning Rate 0.0876304979467078:
+Training loss:3.884 acc_avg:78.971% acc:86.36% time:287s
+Testing loss:1.603 acc_avg:82.452% acc:87.723% time:4s [best test acc: 90.154%] 
+
+
+Epoch(71/300) Learning Rate 0.08728566886113107:
+Training loss:3.906 acc_avg:78.044% acc:85.591% time:295s
+Testing loss:1.53 acc_avg:85.051% acc:90.762% time:4s [best test acc: 90.762%] 
+
+
+Epoch(72/300) Learning Rate 0.0869368058124269:
+Training loss:3.882 acc_avg:78.812% acc:86.161% time:287s
+Testing loss:1.583 acc_avg:82.449% acc:87.358% time:4s [best test acc: 90.762%] 
+
+
+Epoch(73/300) Learning Rate 0.08658394705735992:
+Training loss:3.878 acc_avg:78.552% acc:85.831% time:292s
+Testing loss:1.575 acc_avg:82.559% acc:88.979% time:4s [best test acc: 90.762%] 
+
+
+Epoch(74/300) Learning Rate 0.08622713129086897:
+Training loss:3.901 acc_avg:78.727% acc:86.105% time:289s
+Testing loss:1.574 acc_avg:83.599% acc:89.06% time:4s [best test acc: 90.762%] 
+
+
+Epoch(75/300) Learning Rate 0.0858663976418238:
+Training loss:3.87 acc_avg:79.033% acc:86.161% time:291s
+Testing loss:1.53 acc_avg:86.508% acc:91.045% time:4s [best test acc: 91.045%] 
+
+
+Epoch(76/300) Learning Rate 0.08550178566873413:
+Training loss:3.912 acc_avg:77.607% acc:85.423% time:292s
+Testing loss:1.541 acc_avg:86.097% acc:90.478% time:4s [best test acc: 91.045%] 
+
+
+Epoch(77/300) Learning Rate 0.08513333535541164:
+Training loss:3.892 acc_avg:78.5% acc:85.846% time:294s
+Testing loss:1.54 acc_avg:86.575% acc:92.058% time:4s [best test acc: 92.058%] 
+
+
+Epoch(78/300) Learning Rate 0.08476108710658517:
+Training loss:3.856 acc_avg:78.814% acc:85.973% time:298s
+Testing loss:1.519 acc_avg:84.392% acc:91.045% time:4s [best test acc: 92.058%] 
+
+
+Epoch(79/300) Learning Rate 0.08438508174347013:
+Training loss:3.856 acc_avg:78.784% acc:86.039% time:297s
+Testing loss:1.555 acc_avg:85.705% acc:90.235% time:4s [best test acc: 92.058%] 
+
+
+Epoch(80/300) Learning Rate 0.08400536049929175:
+Training loss:3.846 acc_avg:78.985% acc:86.197% time:296s
+Testing loss:1.54 acc_avg:86.376% acc:91.126% time:4s [best test acc: 92.058%] 
+
+
+Epoch(81/300) Learning Rate 0.08362196501476353:
+Training loss:3.859 acc_avg:78.946% acc:86.172% time:295s
+Testing loss:1.546 acc_avg:83.0% acc:89.182% time:4s [best test acc: 92.058%] 
+
+
+Epoch(82/300) Learning Rate 0.08323493733352082:
+Training loss:3.879 acc_avg:78.852% acc:86.055% time:288s
+Testing loss:1.585 acc_avg:82.363% acc:87.52% time:4s [best test acc: 92.058%] 
+
+
+Epoch(83/300) Learning Rate 0.08284431989751027:
+Training loss:3.849 acc_avg:79.632% acc:86.513% time:297s
+Testing loss:1.549 acc_avg:85.734% acc:89.789% time:4s [best test acc: 92.058%] 
+
+
+Epoch(84/300) Learning Rate 0.0824501555423356:
+Training loss:3.869 acc_avg:79.48% acc:86.696% time:289s
+Testing loss:1.543 acc_avg:86.995% acc:89.992% time:4s [best test acc: 92.058%] 
+
+
+Epoch(85/300) Learning Rate 0.0820524874925602:
+Training loss:3.843 acc_avg:79.33% acc:86.365% time:290s
+Testing loss:1.537 acc_avg:86.063% acc:90.559% time:4s [best test acc: 92.058%] 
+
+
+Epoch(86/300) Learning Rate 0.081651359356967:
+Training loss:3.881 acc_avg:79.807% acc:86.482% time:295s
+Testing loss:1.556 acc_avg:85.22% acc:89.222% time:4s [best test acc: 92.058%] 
+
+
+Epoch(87/300) Learning Rate 0.08124681512377642:
+Training loss:3.825 acc_avg:79.516% acc:86.513% time:298s
+Testing loss:1.524 acc_avg:87.195% acc:91.41% time:4s [best test acc: 92.058%] 
+
+
+Epoch(88/300) Learning Rate 0.08083889915582239:
+Training loss:3.843 acc_avg:80.011% acc:86.874% time:292s
+Testing loss:1.56 acc_avg:85.67% acc:89.789% time:4s [best test acc: 92.058%] 
+
+
+Epoch(89/300) Learning Rate 0.0804276561856876:
+Training loss:3.869 acc_avg:79.159% acc:86.08% time:294s
+Testing loss:1.553 acc_avg:85.313% acc:90.397% time:4s [best test acc: 92.058%] 
+
+
+Epoch(90/300) Learning Rate 0.08001313131079803:
+Training loss:3.854 acc_avg:79.863% acc:86.518% time:293s
+Testing loss:1.557 acc_avg:84.729% acc:90.6% time:4s [best test acc: 92.058%] 
+
+
+Epoch(91/300) Learning Rate 0.07959536998847747:
+Training loss:3.842 acc_avg:79.589% acc:86.798% time:288s
+Testing loss:1.546 acc_avg:85.897% acc:88.898% time:4s [best test acc: 92.058%] 
+
+
+Epoch(92/300) Learning Rate 0.07917441803096265:
+Training loss:3.843 acc_avg:79.585% acc:86.304% time:292s
+Testing loss:1.532 acc_avg:84.554% acc:90.883% time:4s [best test acc: 92.058%] 
+
+
+Epoch(93/300) Learning Rate 0.07875032160037942:
+Training loss:3.825 acc_avg:80.083% acc:86.762% time:296s
+Testing loss:1.524 acc_avg:86.734% acc:90.6% time:4s [best test acc: 92.058%] 
+
+
+Epoch(94/300) Learning Rate 0.07832312720368052:
+Training loss:3.81 acc_avg:80.642% acc:87.413% time:292s
+Testing loss:1.524 acc_avg:85.722% acc:89.951% time:4s [best test acc: 92.058%] 
+
+
+Epoch(95/300) Learning Rate 0.07789288168754557:
+Training loss:3.832 acc_avg:80.21% acc:86.889% time:296s
+Testing loss:1.554 acc_avg:85.801% acc:89.992% time:4s [best test acc: 92.058%] 
+
+
+Epoch(96/300) Learning Rate 0.07745963223324388:
+Training loss:3.834 acc_avg:80.123% acc:86.915% time:291s
+Testing loss:1.548 acc_avg:87.153% acc:89.546% time:4s [best test acc: 92.058%] 
+
+
+Epoch(97/300) Learning Rate 0.07702342635146037:
+Training loss:3.819 acc_avg:80.086% acc:86.976% time:293s
+Testing loss:1.512 acc_avg:86.554% acc:91.491% time:4s [best test acc: 92.058%] 
+
+
+Epoch(98/300) Learning Rate 0.07658431187708559:
+Training loss:3.84 acc_avg:80.52% acc:87.083% time:292s
+Testing loss:1.533 acc_avg:86.768% acc:90.721% time:4s [best test acc: 92.058%] 
+
+
+Epoch(99/300) Learning Rate 0.07614233696396999:
+Training loss:3.827 acc_avg:80.632% acc:87.179% time:291s
+Testing loss:1.522 acc_avg:86.601% acc:90.113% time:4s [best test acc: 92.058%] 
+
+
+Epoch(100/300) Learning Rate 0.07569755007964343:
+Training loss:3.847 acc_avg:80.3% acc:86.793% time:292s
+Testing loss:1.521 acc_avg:85.781% acc:90.357% time:4s [best test acc: 92.058%] 
+
+
+Epoch(101/300) Learning Rate 0.07525000000000005:
+Training loss:3.821 acc_avg:80.785% acc:87.322% time:291s
+Testing loss:1.54 acc_avg:85.421% acc:90.276% time:4s [best test acc: 92.058%] 
+
+
+Epoch(102/300) Learning Rate 0.07479973580394952:
+Training loss:3.821 acc_avg:80.017% acc:86.706% time:298s
+Testing loss:1.524 acc_avg:86.649% acc:90.762% time:4s [best test acc: 92.058%] 
+
+
+Epoch(103/300) Learning Rate 0.07434680686803495:
+Training loss:3.805 acc_avg:81.027% acc:87.378% time:295s
+Testing loss:1.54 acc_avg:85.726% acc:89.06% time:4s [best test acc: 92.058%] 
+
+
+Epoch(104/300) Learning Rate 0.07389126286101823:
+Training loss:3.789 acc_avg:81.331% acc:87.653% time:295s
+Testing loss:1.532 acc_avg:88.521% acc:91.126% time:4s [best test acc: 92.058%] 
+
+
+Epoch(105/300) Learning Rate 0.07343315373843322:
+Training loss:3.809 acc_avg:80.342% acc:86.945% time:292s
+Testing loss:1.506 acc_avg:86.404% acc:91.126% time:4s [best test acc: 92.058%] 
+
+
+Epoch(106/300) Learning Rate 0.07297252973710762:
+Training loss:3.788 acc_avg:80.305% acc:87.047% time:296s
+Testing loss:1.512 acc_avg:87.691% acc:91.532% time:4s [best test acc: 92.058%] 
+
+
+Epoch(107/300) Learning Rate 0.07250944136965395:
+Training loss:3.786 acc_avg:81.12% acc:87.388% time:295s
+Testing loss:1.508 acc_avg:87.658% acc:91.653% time:4s [best test acc: 92.058%] 
+
+
+Epoch(108/300) Learning Rate 0.07204393941893027:
+Training loss:3.782 acc_avg:80.66% acc:87.261% time:296s
+Testing loss:1.522 acc_avg:86.55% acc:90.235% time:4s [best test acc: 92.058%] 
+
+
+Epoch(109/300) Learning Rate 0.07157607493247115:
+Training loss:3.774 acc_avg:81.196% acc:87.724% time:290s
+Testing loss:1.509 acc_avg:87.741% acc:90.964% time:4s [best test acc: 92.058%] 
+
+
+Epoch(110/300) Learning Rate 0.07110589921688991:
+Training loss:3.78 acc_avg:81.354% acc:87.587% time:288s
+Testing loss:1.501 acc_avg:87.151% acc:91.896% time:4s [best test acc: 92.058%] 
+
+
+Epoch(111/300) Learning Rate 0.07063346383225215:
+Training loss:3.809 acc_avg:80.671% acc:87.006% time:297s
+Testing loss:1.539 acc_avg:85.016% acc:89.708% time:4s [best test acc: 92.058%] 
+
+
+Epoch(112/300) Learning Rate 0.07015882058642169:
+Training loss:3.796 acc_avg:80.353% acc:86.961% time:296s
+Testing loss:1.504 acc_avg:87.647% acc:91.288% time:4s [best test acc: 92.058%] 
+
+
+Epoch(113/300) Learning Rate 0.06968202152937915:
+Training loss:3.771 acc_avg:81.691% acc:87.836% time:293s
+Testing loss:1.52 acc_avg:88.079% acc:91.572% time:4s [best test acc: 92.058%] 
+
+
+Epoch(114/300) Learning Rate 0.06920311894751419:
+Training loss:3.779 acc_avg:81.007% acc:87.561% time:292s
+Testing loss:1.535 acc_avg:86.818% acc:88.695% time:4s [best test acc: 92.058%] 
+
+
+Epoch(115/300) Learning Rate 0.06872216535789162:
+Training loss:3.766 acc_avg:81.175% acc:87.536% time:295s
+Testing loss:1.514 acc_avg:88.334% acc:90.559% time:4s [best test acc: 92.058%] 
+
+
+Epoch(116/300) Learning Rate 0.0682392135024924:
+Training loss:3.761 acc_avg:81.292% acc:87.648% time:290s
+Testing loss:1.535 acc_avg:86.087% acc:90.478% time:4s [best test acc: 92.058%] 
+
+
+Epoch(117/300) Learning Rate 0.0677543163424299:
+Training loss:3.78 acc_avg:81.369% acc:87.536% time:280s
+Testing loss:1.519 acc_avg:87.292% acc:90.6% time:4s [best test acc: 92.058%] 
+
+
+Epoch(118/300) Learning Rate 0.06726752705214198:
+Training loss:3.783 acc_avg:81.231% acc:87.658% time:284s
+Testing loss:1.514 acc_avg:87.042% acc:90.843% time:4s [best test acc: 92.058%] 
+
+
+Epoch(119/300) Learning Rate 0.06677889901355992:
+Training loss:3.78 acc_avg:81.063% acc:87.739% time:281s
+Testing loss:1.531 acc_avg:87.612% acc:90.883% time:4s [best test acc: 92.058%] 
+
+
+Epoch(120/300) Learning Rate 0.06628848581025451:
+Training loss:3.769 acc_avg:81.366% acc:87.683% time:275s
+Testing loss:1.549 acc_avg:88.557% acc:90.762% time:4s [best test acc: 92.058%] 
+
+
+Epoch(121/300) Learning Rate 0.06579634122155995:
+Training loss:3.754 acc_avg:82.014% acc:88.233% time:280s
+Testing loss:1.515 acc_avg:85.997% acc:91.41% time:4s [best test acc: 92.058%] 
+
+
+Epoch(122/300) Learning Rate 0.06530251921667633:
+Training loss:3.783 acc_avg:81.376% acc:87.658% time:264s
+Testing loss:1.513 acc_avg:86.788% acc:90.721% time:4s [best test acc: 92.058%] 
+
+
+Epoch(123/300) Learning Rate 0.06480707394875139:
+Training loss:3.782 acc_avg:81.232% acc:87.541% time:267s
+Testing loss:1.51 acc_avg:88.887% acc:92.301% time:4s [best test acc: 92.301%] 
+
+
+Epoch(124/300) Learning Rate 0.0643100597489419:
+Training loss:3.782 acc_avg:81.099% acc:87.464% time:275s
+Testing loss:1.525 acc_avg:84.976% acc:89.506% time:4s [best test acc: 92.301%] 
+
+
+Epoch(125/300) Learning Rate 0.06381153112045569:
+Training loss:3.804 acc_avg:81.633% acc:87.612% time:271s
+Testing loss:1.511 acc_avg:86.563% acc:91.451% time:4s [best test acc: 92.301%] 
+
+
+Epoch(126/300) Learning Rate 0.06331154273257482:
+Training loss:3.734 acc_avg:82.453% acc:88.442% time:276s
+Testing loss:1.515 acc_avg:86.621% acc:90.721% time:4s [best test acc: 92.301%] 
+
+
+Epoch(127/300) Learning Rate 0.06281014941466033:
+Training loss:3.762 acc_avg:81.832% acc:87.994% time:272s
+Testing loss:1.498 acc_avg:88.03% acc:91.937% time:4s [best test acc: 92.301%] 
+
+
+Epoch(128/300) Learning Rate 0.06230740615013978:
+Training loss:3.752 acc_avg:82.137% acc:88.207% time:273s
+Testing loss:1.513 acc_avg:86.997% acc:91.126% time:4s [best test acc: 92.301%] 
+
+
+Epoch(129/300) Learning Rate 0.06180336807047749:
+Training loss:3.767 acc_avg:82.234% acc:88.126% time:272s
+Testing loss:1.508 acc_avg:88.167% acc:91.775% time:4s [best test acc: 92.301%] 
+
+
+Epoch(130/300) Learning Rate 0.06129809044912889:
+Training loss:3.729 acc_avg:82.848% acc:88.61% time:272s
+Testing loss:1.493 acc_avg:86.876% acc:91.167% time:4s [best test acc: 92.301%] 
+
+
+Epoch(131/300) Learning Rate 0.06079162869547911:
+Training loss:3.752 acc_avg:82.12% acc:88.436% time:276s
+Testing loss:1.499 acc_avg:88.42% acc:91.41% time:4s [best test acc: 92.301%] 
+
+
+Epoch(132/300) Learning Rate 0.06028403834876676:
+Training loss:3.731 acc_avg:82.145% acc:88.06% time:286s
+Testing loss:1.493 acc_avg:87.228% acc:91.896% time:4s [best test acc: 92.301%] 
+
+
+Epoch(133/300) Learning Rate 0.0597753750719934:
+Training loss:3.733 acc_avg:81.717% acc:88.029% time:276s
+Testing loss:1.515 acc_avg:87.046% acc:90.883% time:4s [best test acc: 92.301%] 
+
+
+Epoch(134/300) Learning Rate 0.059265694645819406:
+Training loss:3.734 acc_avg:82.541% acc:88.421% time:274s
+Testing loss:1.524 acc_avg:87.172% acc:90.964% time:4s [best test acc: 92.301%] 
+
+
+Epoch(135/300) Learning Rate 0.05875505296244709:
+Training loss:3.716 acc_avg:82.895% acc:88.681% time:280s
+Testing loss:1.487 acc_avg:88.246% acc:92.058% time:4s [best test acc: 92.301%] 
+
+
+Epoch(136/300) Learning Rate 0.05824350601949146:
+Training loss:3.741 acc_avg:82.644% acc:88.518% time:277s
+Testing loss:1.493 acc_avg:87.905% acc:91.856% time:4s [best test acc: 92.301%] 
+
+
+Epoch(137/300) Learning Rate 0.05773110991383941:
+Training loss:3.775 acc_avg:81.763% acc:88.08% time:270s
+Testing loss:1.511 acc_avg:86.928% acc:91.005% time:4s [best test acc: 92.301%] 
+
+
+Epoch(138/300) Learning Rate 0.05721792083549809:
+Training loss:3.734 acc_avg:82.704% acc:88.691% time:278s
+Testing loss:1.523 acc_avg:86.13% acc:90.438% time:4s [best test acc: 92.301%] 
+
+
+Epoch(139/300) Learning Rate 0.05670399506143308:
+Training loss:3.754 acc_avg:82.368% acc:88.309% time:272s
+Testing loss:1.503 acc_avg:87.584% acc:91.896% time:4s [best test acc: 92.301%] 
+
+
+Epoch(140/300) Learning Rate 0.05618938894939692:
+Training loss:3.728 acc_avg:82.293% acc:88.34% time:272s
+Testing loss:1.504 acc_avg:88.455% acc:90.6% time:4s [best test acc: 92.301%] 
+
+
+Epoch(141/300) Learning Rate 0.05567415893174888:
+Training loss:3.758 acc_avg:82.313% acc:88.141% time:275s
+Testing loss:1.512 acc_avg:85.512% acc:91.126% time:4s [best test acc: 92.301%] 
+
+
+Epoch(142/300) Learning Rate 0.05515836150926649:
+Training loss:3.738 acc_avg:82.637% acc:88.599% time:271s
+Testing loss:1.491 acc_avg:87.883% acc:91.896% time:4s [best test acc: 92.301%] 
+
+
+Epoch(143/300) Learning Rate 0.05464205324494964:
+Training loss:3.692 acc_avg:83.515% acc:88.945% time:281s
+Testing loss:1.492 acc_avg:88.365% acc:92.18% time:4s [best test acc: 92.301%] 
+
+
+Epoch(144/300) Learning Rate 0.054125290757817794:
+Training loss:3.715 acc_avg:83.455% acc:88.986% time:279s
+Testing loss:1.507 acc_avg:87.149% acc:91.613% time:4s [best test acc: 92.301%] 
+
+
+Epoch(145/300) Learning Rate 0.05360813071670104:
+Training loss:3.749 acc_avg:82.89% acc:88.63% time:276s
+Testing loss:1.5 acc_avg:87.908% acc:91.694% time:4s [best test acc: 92.301%] 
+
+
+Epoch(146/300) Learning Rate 0.05309062983402575:
+Training loss:3.73 acc_avg:82.544% acc:88.66% time:277s
+Testing loss:1.506 acc_avg:87.053% acc:90.843% time:4s [best test acc: 92.301%] 
+
+
+Epoch(147/300) Learning Rate 0.05257284485959541:
+Training loss:3.693 acc_avg:82.924% acc:88.956% time:282s
+Testing loss:1.494 acc_avg:88.741% acc:91.613% time:4s [best test acc: 92.301%] 
+
+
+Epoch(148/300) Learning Rate 0.05205483257436736:
+Training loss:3.713 acc_avg:83.07% acc:88.94% time:278s
+Testing loss:1.502 acc_avg:89.204% acc:90.883% time:4s [best test acc: 92.301%] 
+
+
+Epoch(149/300) Learning Rate 0.05153664978422619:
+Training loss:3.717 acc_avg:82.851% acc:88.808% time:279s
+Testing loss:1.49 acc_avg:87.449% acc:92.261% time:4s [best test acc: 92.301%] 
+
+
+Epoch(150/300) Learning Rate 0.051018353313754185:
+Training loss:3.683 acc_avg:83.554% acc:88.951% time:279s
+Testing loss:1.491 acc_avg:86.724% acc:91.167% time:4s [best test acc: 92.301%] 
+
+
+Epoch(151/300) Learning Rate 0.05050000000000002:
+Training loss:3.694 acc_avg:83.364% acc:88.991% time:279s
+Testing loss:1.511 acc_avg:89.095% acc:92.018% time:4s [best test acc: 92.301%] 
+
+
+Epoch(152/300) Learning Rate 0.049981646686245856:
+Training loss:3.699 acc_avg:83.667% acc:89.312% time:276s
+Testing loss:1.507 acc_avg:88.425% acc:91.126% time:4s [best test acc: 92.301%] 
+
+
+Epoch(153/300) Learning Rate 0.04946335021577387:
+Training loss:3.721 acc_avg:82.807% acc:88.66% time:262s
+Testing loss:1.502 acc_avg:88.617% acc:91.248% time:4s [best test acc: 92.301%] 
+
+
+Epoch(154/300) Learning Rate 0.04894516742563267:
+Training loss:3.704 acc_avg:83.335% acc:89.001% time:268s
+Testing loss:1.513 acc_avg:88.005% acc:90.478% time:4s [best test acc: 92.301%] 
+
+
+Epoch(155/300) Learning Rate 0.04842715514040464:
+Training loss:3.727 acc_avg:83.813% acc:89.037% time:269s
+Testing loss:1.492 acc_avg:86.558% acc:91.167% time:4s [best test acc: 92.301%] 
+
+
+Epoch(156/300) Learning Rate 0.0479093701659743:
+Training loss:3.705 acc_avg:83.742% acc:89.271% time:275s
+Testing loss:1.494 acc_avg:89.465% acc:92.585% time:4s [best test acc: 92.585%] 
+
+
+Epoch(157/300) Learning Rate 0.04739186928329901:
+Training loss:3.709 acc_avg:83.632% acc:89.062% time:275s
+Testing loss:1.481 acc_avg:86.824% acc:91.896% time:4s [best test acc: 92.585%] 
+
+
+Epoch(158/300) Learning Rate 0.046874709242182254:
+Training loss:3.717 acc_avg:83.082% acc:88.711% time:274s
+Testing loss:1.481 acc_avg:88.5% acc:92.342% time:4s [best test acc: 92.585%] 
+
+
+Epoch(159/300) Learning Rate 0.046357946755050394:
+Training loss:3.666 acc_avg:83.717% acc:89.098% time:281s
+Testing loss:1.499 acc_avg:87.555% acc:90.762% time:4s [best test acc: 92.585%] 
+
+
+Epoch(160/300) Learning Rate 0.045841638490733555:
+Training loss:3.678 acc_avg:84.042% acc:89.281% time:275s
+Testing loss:1.485 acc_avg:89.291% acc:92.828% time:4s [best test acc: 92.828%] 
+
+
+Epoch(161/300) Learning Rate 0.045325841068251174:
+Training loss:3.656 acc_avg:84.191% acc:89.515% time:280s
+Testing loss:1.492 acc_avg:89.192% acc:92.018% time:4s [best test acc: 92.828%] 
+
+
+Epoch(162/300) Learning Rate 0.04481061105060312:
+Training loss:3.69 acc_avg:84.229% acc:89.495% time:267s
+Testing loss:1.489 acc_avg:86.737% acc:91.775% time:4s [best test acc: 92.828%] 
+
+
+Epoch(163/300) Learning Rate 0.04429600493856695:
+Training loss:3.666 acc_avg:84.236% acc:89.571% time:273s
+Testing loss:1.487 acc_avg:88.87% acc:92.382% time:4s [best test acc: 92.828%] 
+
+
+Epoch(164/300) Learning Rate 0.04378207916450195:
+Training loss:3.682 acc_avg:84.238% acc:89.612% time:274s
+Testing loss:1.49 acc_avg:88.449% acc:91.815% time:4s [best test acc: 92.828%] 
+
+
+Epoch(165/300) Learning Rate 0.04326889008616065:
+Training loss:3.675 acc_avg:84.102% acc:89.358% time:275s
+Testing loss:1.47 acc_avg:89.483% acc:92.261% time:4s [best test acc: 92.828%] 
+
+
+Epoch(166/300) Learning Rate 0.0427564939805086:
+Training loss:3.645 acc_avg:84.878% acc:89.953% time:277s
+Testing loss:1.488 acc_avg:88.512% acc:92.504% time:4s [best test acc: 92.828%] 
+
+
+Epoch(167/300) Learning Rate 0.04224494703755294:
+Training loss:3.652 acc_avg:84.534% acc:89.577% time:278s
+Testing loss:1.468 acc_avg:87.929% acc:91.815% time:4s [best test acc: 92.828%] 
+
+
+Epoch(168/300) Learning Rate 0.04173430535418064:
+Training loss:3.634 acc_avg:84.6% acc:89.704% time:282s
+Testing loss:1.471 acc_avg:90.346% acc:93.193% time:4s [best test acc: 93.193%] 
+
+
+Epoch(169/300) Learning Rate 0.041224624928006645:
+Training loss:3.673 acc_avg:84.451% acc:89.668% time:273s
+Testing loss:1.475 acc_avg:89.22% acc:92.545% time:4s [best test acc: 93.193%] 
+
+
+Epoch(170/300) Learning Rate 0.040715961651233264:
+Training loss:3.675 acc_avg:84.102% acc:89.617% time:275s
+Testing loss:1.479 acc_avg:88.371% acc:92.18% time:4s [best test acc: 93.193%] 
+
+
+Epoch(171/300) Learning Rate 0.04020837130452092:
+Training loss:3.671 acc_avg:84.92% acc:89.923% time:271s
+Testing loss:1.491 acc_avg:88.722% acc:92.22% time:4s [best test acc: 93.193%] 
+
+
+Epoch(172/300) Learning Rate 0.039701909550871155:
+Training loss:3.629 acc_avg:84.398% acc:89.755% time:281s
+Testing loss:1.496 acc_avg:89.262% acc:92.099% time:4s [best test acc: 93.193%] 
+
+
+Epoch(173/300) Learning Rate 0.03919663192952256:
+Training loss:3.655 acc_avg:84.466% acc:89.653% time:276s
+Testing loss:1.477 acc_avg:89.683% acc:92.95% time:4s [best test acc: 93.193%] 
+
+
+Epoch(174/300) Learning Rate 0.03869259384986026:
+Training loss:3.642 acc_avg:84.816% acc:90.045% time:275s
+Testing loss:1.478 acc_avg:88.882% acc:92.139% time:4s [best test acc: 93.193%] 
+
+
+Epoch(175/300) Learning Rate 0.038189850585339705:
+Training loss:3.631 acc_avg:84.636% acc:89.836% time:279s
+Testing loss:1.472 acc_avg:88.462% acc:92.788% time:4s [best test acc: 93.193%] 
+
+
+Epoch(176/300) Learning Rate 0.037688457267425236:
+Training loss:3.652 acc_avg:84.038% acc:89.414% time:274s
+Testing loss:1.497 acc_avg:88.183% acc:90.357% time:4s [best test acc: 93.193%] 
+
+
+Epoch(177/300) Learning Rate 0.03718846887954437:
+Training loss:3.638 acc_avg:85.703% acc:90.371% time:276s
+Testing loss:1.473 acc_avg:88.662% acc:92.464% time:4s [best test acc: 93.193%] 
+
+
+Epoch(178/300) Learning Rate 0.03668994025105815:
+Training loss:3.63 acc_avg:84.861% acc:90.06% time:275s
+Testing loss:1.485 acc_avg:88.845% acc:91.572% time:4s [best test acc: 93.193%] 
+
+
+Epoch(179/300) Learning Rate 0.03619292605124865:
+Training loss:3.63 acc_avg:84.758% acc:89.902% time:280s
+Testing loss:1.467 acc_avg:89.812% acc:92.585% time:4s [best test acc: 93.193%] 
+
+
+Epoch(180/300) Learning Rate 0.035697480783323715:
+Training loss:3.627 acc_avg:84.778% acc:89.979% time:278s
+Testing loss:1.461 acc_avg:88.83% acc:92.22% time:4s [best test acc: 93.193%] 
+
+
+Epoch(181/300) Learning Rate 0.03520365877844011:
+Training loss:3.63 acc_avg:85.125% acc:90.167% time:272s
+Testing loss:1.491 acc_avg:87.154% acc:90.194% time:4s [best test acc: 93.193%] 
+
+
+Epoch(182/300) Learning Rate 0.03471151418974554:
+Training loss:3.634 acc_avg:85.088% acc:90.08% time:265s
+Testing loss:1.475 acc_avg:89.695% acc:92.666% time:4s [best test acc: 93.193%] 
+
+
+Epoch(183/300) Learning Rate 0.03422110098644013:
+Training loss:3.627 acc_avg:85.04% acc:90.121% time:274s
+Testing loss:1.47 acc_avg:88.555% acc:91.856% time:4s [best test acc: 93.193%] 
+
+
+Epoch(184/300) Learning Rate 0.033732472947858076:
+Training loss:3.65 acc_avg:85.258% acc:90.152% time:274s
+Testing loss:1.466 acc_avg:90.133% acc:93.031% time:4s [best test acc: 93.193%] 
+
+
+Epoch(185/300) Learning Rate 0.033245683657570156:
+Training loss:3.617 acc_avg:84.894% acc:90.065% time:280s
+Testing loss:1.471 acc_avg:87.808% acc:92.099% time:4s [best test acc: 93.193%] 
+
+
+Epoch(186/300) Learning Rate 0.032760786497507646:
+Training loss:3.63 acc_avg:85.708% acc:90.386% time:276s
+Testing loss:1.482 acc_avg:87.912% acc:91.775% time:4s [best test acc: 93.193%] 
+
+
+Epoch(187/300) Learning Rate 0.032277834642108455:
+Training loss:3.612 acc_avg:85.428% acc:90.355% time:281s
+Testing loss:1.475 acc_avg:88.378% acc:91.896% time:4s [best test acc: 93.193%] 
+
+
+Epoch(188/300) Learning Rate 0.031796881052485876:
+Training loss:3.627 acc_avg:85.775% acc:90.635% time:279s
+Testing loss:1.472 acc_avg:88.953% acc:92.828% time:4s [best test acc: 93.193%] 
+
+
+Epoch(189/300) Learning Rate 0.03131797847062091:
+Training loss:3.607 acc_avg:85.87% acc:90.579% time:277s
+Testing loss:1.474 acc_avg:89.429% acc:92.747% time:4s [best test acc: 93.193%] 
+
+
+Epoch(190/300) Learning Rate 0.030841179413578355:
+Training loss:3.619 acc_avg:86.279% acc:90.854% time:280s
+Testing loss:1.476 acc_avg:89.445% acc:92.585% time:4s [best test acc: 93.193%] 
+
+
+Epoch(191/300) Learning Rate 0.030366536167747888:
+Training loss:3.6 acc_avg:85.231% acc:90.259% time:283s
+Testing loss:1.47 acc_avg:89.216% acc:92.382% time:4s [best test acc: 93.193%] 
+
+
+Epoch(192/300) Learning Rate 0.02989410078311015:
+Training loss:3.607 acc_avg:85.932% acc:90.686% time:281s
+Testing loss:1.462 acc_avg:88.646% acc:91.937% time:4s [best test acc: 93.193%] 
+
+
+Epoch(193/300) Learning Rate 0.029423925067528903:
+Training loss:3.585 acc_avg:85.249% acc:90.289% time:283s
+Testing loss:1.475 acc_avg:88.616% acc:91.694% time:4s [best test acc: 93.193%] 
+
+
+Epoch(194/300) Learning Rate 0.02895606058106979:
+Training loss:3.564 acc_avg:86.035% acc:90.712% time:291s
+Testing loss:1.461 acc_avg:89.657% acc:92.869% time:4s [best test acc: 93.193%] 
+
+
+Epoch(195/300) Learning Rate 0.028490558630346097:
+Training loss:3.604 acc_avg:86.19% acc:90.732% time:283s
+Testing loss:1.466 acc_avg:89.158% acc:92.545% time:4s [best test acc: 93.193%] 
+
+
+Epoch(196/300) Learning Rate 0.028027470262892432:
+Training loss:3.59 acc_avg:86.148% acc:90.997% time:280s
+Testing loss:1.471 acc_avg:89.108% acc:92.666% time:4s [best test acc: 93.193%] 
+
+
+Epoch(197/300) Learning Rate 0.027566846261566854:
+Training loss:3.592 acc_avg:86.086% acc:90.747% time:282s
+Testing loss:1.463 acc_avg:89.949% acc:92.585% time:4s [best test acc: 93.193%] 
+
+
+Epoch(198/300) Learning Rate 0.02710873713898183:
+Training loss:3.584 acc_avg:86.007% acc:90.508% time:283s
+Testing loss:1.466 acc_avg:88.083% acc:91.977% time:4s [best test acc: 93.193%] 
+
+
+Epoch(199/300) Learning Rate 0.026653193131965083:
+Training loss:3.607 acc_avg:86.089% acc:90.834% time:278s
+Testing loss:1.47 acc_avg:89.803% acc:92.504% time:4s [best test acc: 93.193%] 
+
+
+Epoch(200/300) Learning Rate 0.026200264196050527:
+Training loss:3.592 acc_avg:86.213% acc:90.823% time:287s
+Testing loss:1.466 acc_avg:89.608% acc:92.342% time:4s [best test acc: 93.193%] 
+
+
+Epoch(201/300) Learning Rate 0.025749999999999988:
+Training loss:3.609 acc_avg:86.554% acc:91.088% time:278s
+Testing loss:1.458 acc_avg:89.695% acc:92.747% time:4s [best test acc: 93.193%] 
+
+
+Epoch(202/300) Learning Rate 0.02530244992035662:
+Training loss:3.572 acc_avg:86.591% acc:91.368% time:282s
+Testing loss:1.468 acc_avg:89.837% acc:92.747% time:4s [best test acc: 93.193%] 
+
+
+Epoch(203/300) Learning Rate 0.024857663036030063:
+Training loss:3.565 acc_avg:86.219% acc:90.92% time:281s
+Testing loss:1.457 acc_avg:89.858% acc:92.909% time:4s [best test acc: 93.193%] 
+
+
+Epoch(204/300) Learning Rate 0.02441568812291446:
+Training loss:3.599 acc_avg:86.28% acc:91.007% time:276s
+Testing loss:1.456 acc_avg:89.707% acc:93.112% time:4s [best test acc: 93.193%] 
+
+
+Epoch(205/300) Learning Rate 0.023976573648539678:
+Training loss:3.573 acc_avg:86.639% acc:91.246% time:279s
+Testing loss:1.46 acc_avg:90.366% acc:92.99% time:4s [best test acc: 93.193%] 
+
+
+Epoch(206/300) Learning Rate 0.023540367766756175:
+Training loss:3.561 acc_avg:86.373% acc:90.869% time:283s
+Testing loss:1.459 acc_avg:89.262% acc:92.828% time:4s [best test acc: 93.193%] 
+
+
+Epoch(207/300) Learning Rate 0.02310711831245447:
+Training loss:3.562 acc_avg:86.624% acc:91.144% time:287s
+Testing loss:1.46 acc_avg:89.037% acc:92.747% time:4s [best test acc: 93.193%] 
+
+
+Epoch(208/300) Learning Rate 0.022676872796319546:
+Training loss:3.553 acc_avg:87.092% acc:91.358% time:283s
+Testing loss:1.471 acc_avg:89.441% acc:92.099% time:4s [best test acc: 93.193%] 
+
+
+Epoch(209/300) Learning Rate 0.022249678399620637:
+Training loss:3.596 acc_avg:86.73% acc:91.19% time:277s
+Testing loss:1.444 acc_avg:89.621% acc:93.152% time:4s [best test acc: 93.193%] 
+
+
+Epoch(210/300) Learning Rate 0.021825581969037392:
+Training loss:3.556 acc_avg:86.421% acc:91.012% time:283s
+Testing loss:1.446 acc_avg:91.12% acc:93.314% time:4s [best test acc: 93.314%] 
+
+
+Epoch(211/300) Learning Rate 0.021404630011522586:
+Training loss:3.566 acc_avg:86.993% acc:91.149% time:260s
+Testing loss:1.456 acc_avg:90.449% acc:93.233% time:4s [best test acc: 93.314%] 
+
+
+Epoch(212/300) Learning Rate 0.02098686868920201:
+Training loss:3.556 acc_avg:87.419% acc:91.633% time:269s
+Testing loss:1.44 acc_avg:89.841% acc:93.112% time:4s [best test acc: 93.314%] 
+
+
+Epoch(213/300) Learning Rate 0.020572343814312444:
+Training loss:3.546 acc_avg:87.1% acc:91.17% time:278s
+Testing loss:1.448 acc_avg:90.378% acc:93.436% time:4s [best test acc: 93.436%] 
+
+
+Epoch(214/300) Learning Rate 0.020161100844177673:
+Training loss:3.538 acc_avg:87.476% acc:91.684% time:280s
+Testing loss:1.448 acc_avg:88.728% acc:92.382% time:4s [best test acc: 93.436%] 
+
+
+Epoch(215/300) Learning Rate 0.01975318487622364:
+Training loss:3.516 acc_avg:88.009% acc:92.045% time:279s
+Testing loss:1.456 acc_avg:89.686% acc:92.747% time:4s [best test acc: 93.436%] 
+
+
+Epoch(216/300) Learning Rate 0.019348640643033054:
+Training loss:3.558 acc_avg:87.048% acc:91.429% time:277s
+Testing loss:1.449 acc_avg:88.903% acc:92.464% time:4s [best test acc: 93.436%] 
+
+
+Epoch(217/300) Learning Rate 0.018947512507439857:
+Training loss:3.535 acc_avg:87.751% acc:91.964% time:277s
+Testing loss:1.445 acc_avg:89.512% acc:93.152% time:4s [best test acc: 93.436%] 
+
+
+Epoch(218/300) Learning Rate 0.018549844457664454:
+Training loss:3.526 acc_avg:88.337% acc:92.299% time:280s
+Testing loss:1.449 acc_avg:89.778% acc:92.828% time:4s [best test acc: 93.436%] 
+
+
+Epoch(219/300) Learning Rate 0.018155680102489795:
+Training loss:3.538 acc_avg:87.232% acc:91.419% time:280s
+Testing loss:1.455 acc_avg:90.103% acc:92.95% time:4s [best test acc: 93.436%] 
+
+
+Epoch(220/300) Learning Rate 0.017765062666479224:
+Training loss:3.525 acc_avg:87.615% acc:91.811% time:281s
+Testing loss:1.445 acc_avg:90.462% acc:93.558% time:4s [best test acc: 93.558%] 
+
+
+Epoch(221/300) Learning Rate 0.017378034985236518:
+Training loss:3.528 acc_avg:87.408% acc:91.607% time:282s
+Testing loss:1.456 acc_avg:90.62% acc:92.99% time:4s [best test acc: 93.558%] 
+
+
+Epoch(222/300) Learning Rate 0.0169946395007083:
+Training loss:3.52 acc_avg:87.487% acc:91.745% time:275s
+Testing loss:1.442 acc_avg:89.858% acc:93.233% time:4s [best test acc: 93.558%] 
+
+
+Epoch(223/300) Learning Rate 0.016614918256529908:
+Training loss:3.504 acc_avg:87.468% acc:91.714% time:277s
+Testing loss:1.433 acc_avg:90.408% acc:93.314% time:4s [best test acc: 93.558%] 
+
+
+Epoch(224/300) Learning Rate 0.016238912893414868:
+Training loss:3.503 acc_avg:87.458% acc:91.719% time:283s
+Testing loss:1.44 acc_avg:90.216% acc:92.99% time:4s [best test acc: 93.558%] 
+
+
+Epoch(225/300) Learning Rate 0.015866664644588403:
+Training loss:3.496 acc_avg:88.492% acc:92.269% time:279s
+Testing loss:1.44 acc_avg:90.733% acc:93.233% time:4s [best test acc: 93.558%] 
+
+
+Epoch(226/300) Learning Rate 0.015498214331265896:
+Training loss:3.48 acc_avg:87.764% acc:91.938% time:284s
+Testing loss:1.441 acc_avg:90.778% acc:93.112% time:4s [best test acc: 93.558%] 
+
+
+Epoch(227/300) Learning Rate 0.015133602358176242:
+Training loss:3.488 acc_avg:88.216% acc:92.193% time:276s
+Testing loss:1.436 acc_avg:89.983% acc:92.95% time:4s [best test acc: 93.558%] 
+
+
+Epoch(228/300) Learning Rate 0.014772868709131068:
+Training loss:3.507 acc_avg:88.501% acc:92.452% time:275s
+Testing loss:1.438 acc_avg:90.336% acc:93.152% time:4s [best test acc: 93.558%] 
+
+
+Epoch(229/300) Learning Rate 0.014416052942640135:
+Training loss:3.514 acc_avg:88.508% acc:92.203% time:273s
+Testing loss:1.444 acc_avg:90.787% acc:93.274% time:4s [best test acc: 93.558%] 
+
+
+Epoch(230/300) Learning Rate 0.014063194187573163:
+Training loss:3.502 acc_avg:88.522% acc:92.299% time:276s
+Testing loss:1.436 acc_avg:90.137% acc:93.679% time:4s [best test acc: 93.679%] 
+
+
+Epoch(231/300) Learning Rate 0.013714331138868975:
+Training loss:3.515 acc_avg:88.532% acc:92.208% time:275s
+Testing loss:1.453 acc_avg:90.299% acc:92.464% time:4s [best test acc: 93.679%] 
+
+
+Epoch(232/300) Learning Rate 0.013369502053292244:
+Training loss:3.49 acc_avg:88.684% acc:92.422% time:276s
+Testing loss:1.444 acc_avg:90.924% acc:93.476% time:4s [best test acc: 93.679%] 
+
+
+Epoch(233/300) Learning Rate 0.013028744745238057:
+Training loss:3.521 acc_avg:87.585% acc:91.857% time:273s
+Testing loss:1.451 acc_avg:90.566% acc:93.395% time:4s [best test acc: 93.679%] 
+
+
+Epoch(234/300) Learning Rate 0.012692096582585202:
+Training loss:3.494 acc_avg:88.858% acc:92.615% time:275s
+Testing loss:1.428 acc_avg:90.766% acc:93.72% time:4s [best test acc: 93.72%] 
+
+
+Epoch(235/300) Learning Rate 0.012359594482598428:
+Training loss:3.502 acc_avg:88.955% acc:92.59% time:272s
+Testing loss:1.44 acc_avg:89.237% acc:93.031% time:4s [best test acc: 93.72%] 
+
+
+Epoch(236/300) Learning Rate 0.012031274907879929:
+Training loss:3.49 acc_avg:88.059% acc:92.177% time:280s
+Testing loss:1.435 acc_avg:90.678% acc:93.395% time:4s [best test acc: 93.72%] 
+
+
+Epoch(237/300) Learning Rate 0.011707173862370922:
+Training loss:3.475 acc_avg:88.633% acc:92.345% time:278s
+Testing loss:1.445 acc_avg:90.136% acc:93.152% time:4s [best test acc: 93.72%] 
+
+
+Epoch(238/300) Learning Rate 0.011387326887403324:
+Training loss:3.476 acc_avg:89.225% acc:92.89% time:274s
+Testing loss:1.437 acc_avg:90.707% acc:93.274% time:4s [best test acc: 93.72%] 
+
+
+Epoch(239/300) Learning Rate 0.011071769057802272:
+Training loss:3.462 acc_avg:88.965% acc:92.625% time:278s
+Testing loss:1.432 acc_avg:90.599% acc:93.598% time:4s [best test acc: 93.72%] 
+
+
+Epoch(240/300) Learning Rate 0.010760534978039825:
+Training loss:3.467 acc_avg:88.488% acc:92.411% time:266s
+Testing loss:1.441 acc_avg:89.988% acc:92.707% time:4s [best test acc: 93.72%] 
+
+
+Epoch(241/300) Learning Rate 0.010453658778440091:
+Training loss:3.454 acc_avg:89.449% acc:92.976% time:253s
+Testing loss:1.443 acc_avg:90.262% acc:92.909% time:4s [best test acc: 93.72%] 
+
+
+Epoch(242/300) Learning Rate 0.010151174111436546:
+Training loss:3.432 acc_avg:89.778% acc:93.058% time:270s
+Testing loss:1.434 acc_avg:90.199% acc:92.99% time:4s [best test acc: 93.72%] 
+
+
+Epoch(243/300) Learning Rate 0.009853114147881634:
+Training loss:3.468 acc_avg:88.949% acc:92.646% time:270s
+Testing loss:1.439 acc_avg:89.766% acc:92.666% time:4s [best test acc: 93.72%] 
+
+
+Epoch(244/300) Learning Rate 0.009559511573409167:
+Training loss:3.455 acc_avg:88.86% acc:92.559% time:275s
+Testing loss:1.426 acc_avg:90.924% acc:93.517% time:4s [best test acc: 93.72%] 
+
+
+Epoch(245/300) Learning Rate 0.00927039858485006:
+Training loss:3.464 acc_avg:88.536% acc:92.503% time:276s
+Testing loss:1.426 acc_avg:90.199% acc:93.274% time:4s [best test acc: 93.72%] 
+
+
+Epoch(246/300) Learning Rate 0.008985806886701496:
+Training loss:3.49 acc_avg:89.165% acc:92.854% time:269s
+Testing loss:1.433 acc_avg:90.211% acc:93.598% time:4s [best test acc: 93.72%] 
+
+
+Epoch(247/300) Learning Rate 0.008705767687650235:
+Training loss:3.465 acc_avg:89.323% acc:92.722% time:273s
+Testing loss:1.437 acc_avg:90.92% acc:93.639% time:4s [best test acc: 93.72%] 
+
+
+Epoch(248/300) Learning Rate 0.008430311697150226:
+Training loss:3.44 acc_avg:89.572% acc:93.022% time:279s
+Testing loss:1.434 acc_avg:90.408% acc:93.152% time:4s [best test acc: 93.72%] 
+
+
+Epoch(249/300) Learning Rate 0.008159469122054907:
+Training loss:3.461 acc_avg:89.879% acc:93.282% time:276s
+Testing loss:1.44 acc_avg:89.724% acc:92.666% time:4s [best test acc: 93.72%] 
+
+
+Epoch(250/300) Learning Rate 0.007893269663304779:
+Training loss:3.458 acc_avg:89.813% acc:93.165% time:275s
+Testing loss:1.439 acc_avg:90.503% acc:92.99% time:4s [best test acc: 93.72%] 
+
+
+Epoch(251/300) Learning Rate 0.007631742512670279:
+Training loss:3.465 acc_avg:89.914% acc:93.185% time:271s
+Testing loss:1.429 acc_avg:90.841% acc:93.517% time:4s [best test acc: 93.72%] 
+
+
+Epoch(252/300) Learning Rate 0.0073749163495506:
+Training loss:3.456 acc_avg:88.98% acc:92.778% time:276s
+Testing loss:1.426 acc_avg:90.232% acc:93.476% time:4s [best test acc: 93.72%] 
+
+
+Epoch(253/300) Learning Rate 0.007122819337828738:
+Training loss:3.456 acc_avg:89.573% acc:93.007% time:281s
+Testing loss:1.43 acc_avg:90.241% acc:93.233% time:4s [best test acc: 93.72%] 
+
+
+Epoch(254/300) Learning Rate 0.006875479122782874:
+Training loss:3.458 acc_avg:89.772% acc:93.307% time:271s
+Testing loss:1.429 acc_avg:90.549% acc:93.355% time:4s [best test acc: 93.72%] 
+
+
+Epoch(255/300) Learning Rate 0.006632922828054857:
+Training loss:3.422 acc_avg:89.315% acc:93.002% time:279s
+Testing loss:1.435 acc_avg:90.087% acc:93.112% time:4s [best test acc: 93.72%] 
+
+
+Epoch(256/300) Learning Rate 0.006395177052675781:
+Training loss:3.431 acc_avg:90.213% acc:93.455% time:265s
+Testing loss:1.427 acc_avg:90.52% acc:93.476% time:4s [best test acc: 93.72%] 
+
+
+Epoch(257/300) Learning Rate 0.0061622678681490595:
+Training loss:3.434 acc_avg:89.736% acc:93.292% time:271s
+Testing loss:1.427 acc_avg:90.741% acc:93.679% time:4s [best test acc: 93.72%] 
+
+
+Epoch(258/300) Learning Rate 0.005934220815591408:
+Training loss:3.447 acc_avg:89.627% acc:93.2% time:275s
+Testing loss:1.428 acc_avg:90.79% acc:93.558% time:4s [best test acc: 93.72%] 
+
+
+Epoch(259/300) Learning Rate 0.00571106090293203:
+Training loss:3.436 acc_avg:89.924% acc:93.302% time:274s
+Testing loss:1.436 acc_avg:90.524% acc:92.828% time:4s [best test acc: 93.72%] 
+
+
+Epoch(260/300) Learning Rate 0.0054928126021700965:
+Training loss:3.412 acc_avg:89.859% acc:93.287% time:279s
+Testing loss:1.435 acc_avg:90.487% acc:93.274% time:4s [best test acc: 93.72%] 
+
+
+Epoch(261/300) Learning Rate 0.005279499846691252:
+Training loss:3.459 acc_avg:90.023% acc:93.48% time:266s
+Testing loss:1.425 acc_avg:90.299% acc:93.112% time:4s [best test acc: 93.72%] 
+
+
+Epoch(262/300) Learning Rate 0.005071146028642935:
+Training loss:3.418 acc_avg:90.5% acc:93.658% time:274s
+Testing loss:1.426 acc_avg:91.149% acc:94.003% time:4s [best test acc: 94.003%] 
+
+
+Epoch(263/300) Learning Rate 0.00486777399636921:
+Training loss:3.41 acc_avg:89.867% acc:93.404% time:277s
+Testing loss:1.433 acc_avg:90.587% acc:93.112% time:4s [best test acc: 94.003%] 
+
+
+Epoch(264/300) Learning Rate 0.004669406051905252:
+Training loss:3.422 acc_avg:90.445% acc:93.694% time:275s
+Testing loss:1.427 acc_avg:90.791% acc:93.598% time:4s [best test acc: 94.003%] 
+
+
+Epoch(265/300) Learning Rate 0.00447606394853155:
+Training loss:3.398 acc_avg:90.307% acc:93.623% time:281s
+Testing loss:1.438 acc_avg:91.107% acc:93.112% time:4s [best test acc: 94.003%] 
+
+
+Epoch(266/300) Learning Rate 0.004287768888388506:
+Training loss:3.419 acc_avg:89.8% acc:93.287% time:273s
+Testing loss:1.421 acc_avg:90.77% acc:93.395% time:4s [best test acc: 94.003%] 
+
+
+Epoch(267/300) Learning Rate 0.004104541520151366:
+Training loss:3.418 acc_avg:90.211% acc:93.582% time:271s
+Testing loss:1.428 acc_avg:90.928% acc:93.517% time:4s [best test acc: 94.003%] 
+
+
+Epoch(268/300) Learning Rate 0.003926401936765834:
+Training loss:3.402 acc_avg:90.221% acc:93.414% time:272s
+Testing loss:1.418 acc_avg:90.858% acc:93.72% time:4s [best test acc: 94.003%] 
+
+
+Epoch(269/300) Learning Rate 0.0037533696732446847:
+Training loss:3.436 acc_avg:90.147% acc:93.409% time:262s
+Testing loss:1.428 acc_avg:91.29% acc:93.882% time:4s [best test acc: 94.003%] 
+
+
+Epoch(270/300) Learning Rate 0.0035854637045255092:
+Training loss:3.436 acc_avg:90.251% acc:93.485% time:241s
+Testing loss:1.428 acc_avg:91.224% acc:93.476% time:4s [best test acc: 94.003%] 
+
+
+Epoch(271/300) Learning Rate 0.003422702443389895:
+Training loss:3.436 acc_avg:90.07% acc:93.47% time:255s
+Testing loss:1.418 acc_avg:90.978% acc:93.558% time:4s [best test acc: 94.003%] 
+
+
+Epoch(272/300) Learning Rate 0.003265103738444292:
+Training loss:3.398 acc_avg:90.617% acc:93.745% time:273s
+Testing loss:1.426 acc_avg:91.144% acc:93.476% time:4s [best test acc: 94.003%] 
+
+
+Epoch(273/300) Learning Rate 0.003112684872162667:
+Training loss:3.39 acc_avg:90.666% acc:93.842% time:274s
+Testing loss:1.43 acc_avg:90.712% acc:93.152% time:4s [best test acc: 94.003%] 
+
+
+Epoch(274/300) Learning Rate 0.002965462558991314:
+Training loss:3.43 acc_avg:90.145% acc:93.47% time:272s
+Testing loss:1.433 acc_avg:90.649% acc:93.031% time:4s [best test acc: 94.003%] 
+
+
+Epoch(275/300) Learning Rate 0.00282345294351592:
+Training loss:3.398 acc_avg:90.656% acc:93.837% time:276s
+Testing loss:1.428 acc_avg:90.562% acc:93.233% time:4s [best test acc: 94.003%] 
+
+
+Epoch(276/300) Learning Rate 0.0026866715986911148:
+Training loss:3.433 acc_avg:90.333% acc:93.48% time:275s
+Testing loss:1.431 acc_avg:91.074% acc:93.395% time:4s [best test acc: 94.003%] 
+
+
+Epoch(277/300) Learning Rate 0.0025551335241327583:
+Training loss:3.412 acc_avg:90.879% acc:93.852% time:266s
+Testing loss:1.427 acc_avg:90.982% acc:93.882% time:4s [best test acc: 94.003%] 
+
+
+Epoch(278/300) Learning Rate 0.0024288531444730164:
+Training loss:3.403 acc_avg:90.582% acc:93.689% time:271s
+Testing loss:1.424 acc_avg:90.353% acc:93.355% time:4s [best test acc: 94.003%] 
+
+
+Epoch(279/300) Learning Rate 0.0023078443077785625:
+Training loss:3.384 acc_avg:91.01% acc:94.132% time:271s
+Testing loss:1.422 acc_avg:90.991% acc:93.436% time:4s [best test acc: 94.003%] 
+
+
+Epoch(280/300) Learning Rate 0.0021921202840320046:
+Training loss:3.412 acc_avg:91.248% acc:94.167% time:266s
+Testing loss:1.428 acc_avg:91.12% acc:93.476% time:4s [best test acc: 94.003%] 
+
+
+Epoch(281/300) Learning Rate 0.002081693763676621:
+Training loss:3.384 acc_avg:91.239% acc:94.106% time:271s
+Testing loss:1.426 acc_avg:90.953% acc:93.517% time:4s [best test acc: 94.003%] 
+
+
+Epoch(282/300) Learning Rate 0.0019765768562247706:
+Training loss:3.395 acc_avg:90.674% acc:93.76% time:273s
+Testing loss:1.424 acc_avg:90.945% acc:93.355% time:4s [best test acc: 94.003%] 
+
+
+Epoch(283/300) Learning Rate 0.0018767810889299115:
+Training loss:3.401 acc_avg:90.989% acc:94.106% time:275s
+Testing loss:1.427 acc_avg:91.137% acc:93.517% time:4s [best test acc: 94.003%] 
+
+
+Epoch(284/300) Learning Rate 0.0017823174055225247:
+Training loss:3.376 acc_avg:90.94% acc:93.796% time:277s
+Testing loss:1.423 acc_avg:90.795% acc:93.274% time:4s [best test acc: 94.003%] 
+
+
+Epoch(285/300) Learning Rate 0.0016931961650100014:
+Training loss:3.395 acc_avg:91.116% acc:94.188% time:268s
+Testing loss:1.426 acc_avg:90.608% acc:93.152% time:4s [best test acc: 94.003%] 
+
+
+Epoch(286/300) Learning Rate 0.0016094271405406842:
+Training loss:3.399 acc_avg:91.171% acc:93.989% time:268s
+Testing loss:1.435 acc_avg:91.066% acc:93.558% time:4s [best test acc: 94.003%] 
+
+
+Epoch(287/300) Learning Rate 0.001531019518332076:
+Training loss:3.397 acc_avg:90.804% acc:93.999% time:271s
+Testing loss:1.421 acc_avg:90.124% acc:92.99% time:4s [best test acc: 94.003%] 
+
+
+Epoch(288/300) Learning Rate 0.0014579818966635406:
+Training loss:3.371 acc_avg:91.03% acc:94.015% time:275s
+Testing loss:1.42 acc_avg:91.17% acc:93.72% time:4s [best test acc: 94.003%] 
+
+
+Epoch(289/300) Learning Rate 0.0013903222849333495:
+Training loss:3.387 acc_avg:91.208% acc:94.279% time:269s
+Testing loss:1.419 acc_avg:90.945% acc:93.517% time:4s [best test acc: 94.003%] 
+
+
+Epoch(290/300) Learning Rate 0.001328048102780375:
+Training loss:3.381 acc_avg:91.356% acc:94.234% time:276s
+Testing loss:1.425 acc_avg:91.041% acc:93.355% time:4s [best test acc: 94.003%] 
+
+
+Epoch(291/300) Learning Rate 0.0012711661792704715:
+Training loss:3.385 acc_avg:90.659% acc:93.714% time:278s
+Testing loss:1.431 acc_avg:90.945% acc:93.355% time:4s [best test acc: 94.003%] 
+
+
+Epoch(292/300) Learning Rate 0.0012196827521475397:
+Training loss:3.407 acc_avg:91.012% acc:94.081% time:275s
+Testing loss:1.418 acc_avg:91.341% acc:93.679% time:4s [best test acc: 94.003%] 
+
+
+Epoch(293/300) Learning Rate 0.0011736034671495333:
+Training loss:3.379 acc_avg:90.572% acc:93.755% time:284s
+Testing loss:1.427 acc_avg:90.866% acc:93.233% time:4s [best test acc: 94.003%] 
+
+
+Epoch(294/300) Learning Rate 0.001132933377389324:
+Training loss:3.399 acc_avg:90.431% acc:93.552% time:279s
+Testing loss:1.428 acc_avg:90.678% acc:93.395% time:4s [best test acc: 94.003%] 
+
+
+Epoch(295/300) Learning Rate 0.0010976769428005576:
+Training loss:3.376 acc_avg:90.949% acc:93.893% time:282s
+Testing loss:1.419 acc_avg:91.136% acc:93.639% time:4s [best test acc: 94.003%] 
+
+
+Epoch(296/300) Learning Rate 0.001067838029648595:
+Training loss:3.39 acc_avg:91.038% acc:93.913% time:273s
+Testing loss:1.426 acc_avg:90.949% acc:93.517% time:4s [best test acc: 94.003%] 
+
+
+Epoch(297/300) Learning Rate 0.0010434199101065098:
+Training loss:3.396 acc_avg:91.197% acc:94.244% time:276s
+Testing loss:1.431 acc_avg:91.015% acc:93.436% time:4s [best test acc: 94.003%] 
+
+
+Epoch(298/300) Learning Rate 0.0010244252618962857:
+Training loss:3.396 acc_avg:90.96% acc:94.122% time:279s
+Testing loss:1.424 acc_avg:91.27% acc:93.558% time:4s [best test acc: 94.003%] 
+
+
+Epoch(299/300) Learning Rate 0.0010108561679951478:
+Training loss:3.386 acc_avg:90.787% acc:93.969% time:258s
+Testing loss:1.424 acc_avg:91.066% acc:93.558% time:4s [best test acc: 94.003%] 
+
+
+Epoch(300/300) Learning Rate 0.001002714116407149:
+Training loss:3.403 acc_avg:90.988% acc:93.974% time:255s
+Testing loss:1.417 acc_avg:90.82% acc:93.476% time:4s [best test acc: 94.003%] 
+
+
+++++++++++++++++Final results++++++++++++++++
+++  Last Train time: 255 | Last Test time: 4  ++
+++  Best Train loss: 3.371 | Best Test loss: 1.417  ++
+++  Best Train acc_B: 91.356 | Best Test acc_B: 91.341  ++
+++  Best Train acc: 94.279 | Best Test acc: 94.003  ++
+++++++++++++++++++++++++++++++++++++++++
